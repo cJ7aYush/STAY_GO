@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>STAY GO — Travel Buddy</title>
+
+  <!-- Times New Roman -->
+  <style>
+    body { font-family: "Times New Roman", Times, serif; }
+  </style>
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- GLOBAL NAVBAR -->
+  <header class="navbar container" id="navbar">
+    <div class="nav-left">
+      <img src="LOGO.png" alt="StayGo logo" class="nav-logo">
+      <div class="title">STAY GO</div>
+    </div>
+    <div class="nav-right">
+      <div class="avatar" id="nav-user" title="Click to sign out">Not logged</div>
+    </div>
+  </header>
+
+  <!-- LOGIN PAGE -->
+  <main id="login-page" class="page active container">
+    <div class="login-layout">
+      <div class="login-visual">
+        <img src="LOGIN.JPEG.png" alt="Login illustration" class="login-hero">
+      </div>
+      <div class="form-card">
+        <h2>WELCOME TO STAYGO</h2>
+        <p class="muted">LOGIN TO BOOK YOUR PARADISE HOTEL AND RENT YOUR DREAM TRAVEL CAR.</p>
+        <div class="form-row">
+          <label for="login-identifier">Phone / Email</label>
+          <input id="login-identifier" type="text" placeholder="Enter phone or email">
+        </div>
+        <div class="form-row">
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" placeholder="Enter password">
+        </div>
+        <div class="row-between">
+          <button id="btn-login" type="button" class="btn">Login</button>
+          <button id="btn-create" type="button" class="btn alt">Create new account</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- CREATE ACCOUNT PAGE -->
+  <main id="create-page" class="page container">
+    <div class="form-card small-center">
+      <h2>Create a new account</h2>
+      <div class="form-row">
+        <label for="reg-name">Full name</label>
+        <input id="reg-name" type="text" placeholder="Your name">
+      </div>
+      <div class="form-row">
+        <label for="reg-identifier">Phone / Email</label>
+        <input id="reg-identifier" type="text" placeholder="Enter phone or email">
+      </div>
+      <div class="form-row">
+        <label for="reg-password">Password</label>
+        <input id="reg-password" type="password" placeholder="Choose a password">
+      </div>
+      <div class="row-between">
+        <button id="reg-cancel" type="button" class="btn alt">Cancel</button>
+        <button id="reg-submit" type="button" class="btn">Create account</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- HOME PAGE -->
+  <main id="home-page" class="page container">
+    <h1>WELCOME TO STAY GO</h1>
+    <p class="muted">Choose your travel needs below.</p>
+    <div class="grid-2">
+      <div class="big-card" id="card-car">
+        <img src="CAR_BG.jpg" alt="Rent cars" />
+        <div class="caption">RENT YOUR DREAM TRAVEL CAR</div>
+      </div>
+      <div class="big-card" id="card-hotel">
+        <img src="HOTEL_BG.jpg" alt="Book hotels" />
+        <div class="caption">RENT YOUR PARADISE HOTEL</div>
+      </div>
+    </div>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <div class="about-title">About Us</div>
+          <p class="muted">STAY GO is a travel buddy website where you can book hotels for stay and rent cars for travel.</p>
+          <div class="copyright">© <span id="year"></span> STAYGO</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- HOTEL PAGE -->
+  <main id="hotel-page" class="page container">
+    <header class="sub-nav">
+      <div class="nav-left">
+        <img src="LOGO.png" alt="logo" class="nav-logo-small" />
+      </div>
+      <div class="nav-center">
+        <input type="text" placeholder="Search hotels..." class="search-bar" />
+      </div>
+      <div class="nav-right">
+        <div id="hotel-user" class="avatar">Account</div>
+        <button class="btn alt" id="hotel-home-btn" type="button">Home</button>
+      </div>
+    </header>
+
+    <img src="HOTEL_BG.jpg" class="hero-img" alt="hotel hero" />
+    <h2>Available Hotels</h2>
+    <div class="cards-grid" id="hotel-cards"></div>
+    <footer class="site-footer">
+      <p>Book your paradise travel hotel.</p>
+    </footer>
+  </main>
+
+  <!-- CAR PAGE -->
+  <main id="car-page" class="page container">
+    <header class="sub-nav">
+      <div class="nav-left">
+        <img src="LOGO.png" alt="logo" class="nav-logo-small" />
+      </div>
+      <div class="nav-center">
+        <input type="text" placeholder="Search cars..." class="search-bar" />
+      </div>
+      <div class="nav-right">
+        <div id="car-user" class="avatar">Account</div>
+        <button class="btn alt" id="car-home-btn" type="button">Home</button>
+      </div>
+    </header>
+
+    <img src="CAR_BG.jpg" class="hero-img" alt="car hero" />
+    <h2>Choose a Car</h2>
+    <div class="cards-grid" id="car-cards"></div>
+    <footer class="site-footer">
+      <p>Book your dream travel car.</p>
+    </footer>
+  </main>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
